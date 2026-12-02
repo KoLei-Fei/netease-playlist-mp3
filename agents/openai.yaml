@@ -1,0 +1,4 @@
+interface:
+  display_name: "网易云歌单转 MP3"
+  short_description: "下载歌单、校验 MP3 并输出 ZIP 路径"
+  default_prompt: "使用 $netease-playlist-mp3 下载这个网易云音乐歌单，并把 MP3 ZIP 文件路径给我。"

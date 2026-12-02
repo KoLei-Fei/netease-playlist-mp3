@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*.part
+.netease-playlist-mp3/
+网易云歌单MP3/
+.cookies*
